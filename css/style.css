@@ -1,0 +1,282 @@
+/* Configurações gerais */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f7f9fb;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #8ecae6;
+    padding: 25px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+header p {
+    margin-bottom: 15px;
+}
+
+/* Menu */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #17324d;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Subtítulos */
+.subtitulo {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Botões */
+.botao {
+    display: inline-block;
+    background-color: #219ebc;
+    color: white;
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: #126782;
+    color: white;
+}
+
+/* ========================= */
+/* PÁGINA SOBRE NÓS */
+/* ========================= */
+
+.sobre-principal {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding-top: 60px;
+    padding-bottom: 50px;
+}
+
+.sobre-texto {
+    flex: 2;
+}
+
+.sobre-texto h2 {
+    font-size: 38px;
+    margin: 10px 0 20px;
+}
+
+.sobre-texto p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.sobre-destaque {
+    flex: 1;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.icone-pet {
+    font-size: 70px;
+}
+
+.sobre-destaque h3 {
+    margin-top: 15px;
+}
+
+.missao {
+    text-align: center;
+    padding-bottom: 60px;
+}
+
+.cards-sobre {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card-sobre {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 30%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.icone {
+    font-size: 40px;
+}
+
+/* ========================= */
+/* PÁGINA DE SERVIÇOS */
+/* ========================= */
+
+.servicos-intro {
+    text-align: center;
+    padding: 55px 0 35px;
+}
+
+.servicos-intro h2 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.servicos-intro p {
+    font-size: 17px;
+}
+
+.cards-servicos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.card-servico {
+    background-color: white;
+    width: 380px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+.card-servico img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-conteudo {
+    padding: 25px;
+}
+
+.servico-icone {
+    font-size: 35px;
+}
+
+.card-conteudo h3 {
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+.card-conteudo p {
+    line-height: 1.6;
+}
+
+.preco {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.telebusca {
+    font-weight: bold;
+}
+
+.agendamento-info {
+    text-align: center;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin-bottom: 60px;
+}
+
+.passos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.passos div {
+    width: 30%;
+}
+
+.passos strong {
+    display: inline-block;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.botao-agendamento {
+    margin-top: 10px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Responsividade para celular */
+@media (max-width: 768px) {
+
+    .sobre-principal {
+        flex-direction: column;
+    }
+
+    .sobre-texto h2 {
+        font-size: 30px;
+    }
+
+    .cards-sobre {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-sobre {
+        width: 85%;
+    }
+
+    .cards-servicos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-servico {
+        width: 90%;
+    }
+
+    .passos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .passos div {
+        width: 90%;
+    }
+}

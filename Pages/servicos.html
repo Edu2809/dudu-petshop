@@ -4,108 +4,175 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dudu Petshop - Serviços</title>
+
+    <title>Serviços - Dudu Petshop</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
 
+    <!-- Cabeçalho -->
     <header>
+        <div class="container">
 
-        <h1>Dudu Petshop</h1>
+            <h1>🐾 Dudu Petshop</h1>
+            <p>Cuidando do seu pet com carinho!</p>
 
-        <h2>Serviços</h2>
+            <!-- Menu -->
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre nós</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                    <li><a href="agendamento.html">Agendamento</a></li>
+                </ul>
+            </nav>
 
-        <h3>
-            Nós oferecemos três tipos de serviços para seu pet:
-            banho, tosa e tosa higiênica.
-            Abaixo poderão ver os nossos serviços.
-        </h3>
-
-        <nav>
-            <ul>
-                <li><a href="../index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-            </ul>
-        </nav>
-
+        </div>
     </header>
 
     <main>
 
-        <article>
+        <!-- Título da página -->
+        <section class="servicos-intro">
 
-            <h3>Banho</h3>
+            <div class="container">
 
-            <img src="../imgs/Banho.jpg" alt="Banho em pet" width="400">
+                <span class="subtitulo">NOSSOS SERVIÇOS</span>
 
-            <p>
-                Oferecemos um banho completo para seu pet.
-            </p>
+                <h2>Cuidados para deixar seu pet ainda mais feliz</h2>
 
-            <p>Preço: R$ 100,00</p>
+                <p>
+                    Escolha o serviço que seu pet precisa e faça
+                    seu agendamento de forma rápida e simples.
+                </p>
 
-            <p>Tele-busca: disponível</p>
+            </div>
 
-        </article>
+        </section>
 
-        <hr>
+        <!-- Cards dos serviços -->
+        <section class="container">
 
-        <article>
+            <div class="cards-servicos">
 
-            <h3>Tosa</h3>
+                <!-- Banho -->
+                <article class="card-servico">
 
-            <img src="../imgs/Tosa.jpg" alt="Tosa em pet" width="400">
+                    <img src="../imgs/Banho.jpg"
+                         alt="Serviço de banho para pets">
 
-            <p>
-                Oferecemos uma tosa completa para seu pet.
-            </p>
+                    <div class="card-conteudo">
 
-            <p>Preço: R$ 90,00</p>
+                        <span class="servico-icone">🛁</span>
 
-            <p>Tele-busca: disponível</p>
+                        <h3>Banho</h3>
 
-        </article>
+                        <p>
+                            Banho para ajudar na higiene e no bem-estar
+                            do seu pet, deixando os pelos limpos e
+                            cuidados.
+                        </p>
 
-        <hr>
+                        <p class="preco">
+                            R$ 40,00
+                        </p>
 
-        <article>
+                        <p class="telebusca">
+                            ✓ Tele-busca disponível
+                        </p>
 
-            <h3>Tosa higiênica</h3>
+                        <a href="agendamento.html" class="botao">
+                            Agendar banho
+                        </a>
 
-            <img src="../imgs/Tosa hiegenica.jpg" alt="Tosa higiênica em pet" width="400">
+                    </div>
 
-            <p>
-                Oferecemos uma tosa higiênica em áreas específicas
-                do seu pet, com todo cuidado.
-            </p>
+                </article>
 
-            <p>Preço: R$ 120,00</p>
+                <!-- Tosa -->
+                <article class="card-servico">
 
-            <p>Tele-busca: disponível</p>
+                    <img src="../imgs/Tosa.jpg"
+                         alt="Serviço de tosa para pets">
 
-        </article>
+                    <div class="card-conteudo">
+
+                        <span class="servico-icone">✂️</span>
+
+                        <h3>Tosa</h3>
+
+                        <p>
+                            Serviço de tosa para ajudar a manter os
+                            pelos do seu pet bem cuidados e confortáveis.
+                        </p>
+
+                        <p class="preco">
+                            R$ 50,00
+                        </p>
+
+                        <p class="telebusca">
+                            ✓ Tele-busca disponível
+                        </p>
+
+                        <a href="agendamento.html" class="botao">
+                            Agendar tosa
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Informações de agendamento -->
+        <section class="agendamento-info container">
+
+            <h2>Como funciona?</h2>
+
+            <div class="passos">
+
+                <div>
+                    <strong>1</strong>
+                    <h3>Escolha o serviço</h3>
+                    <p>Escolha entre banho ou tosa.</p>
+                </div>
+
+                <div>
+                    <strong>2</strong>
+                    <h3>Escolha a data</h3>
+                    <p>Selecione o melhor dia e horário.</p>
+                </div>
+
+                <div>
+                    <strong>3</strong>
+                    <h3>Escolha a entrega</h3>
+                    <p>Escolha tele-busca ou entrega no local.</p>
+                </div>
+
+            </div>
+
+            <a href="agendamento.html" class="botao botao-agendamento">
+                Fazer agendamento
+            </a>
+
+        </section>
 
     </main>
 
-    <hr>
-
+    <!-- Rodapé -->
     <footer>
-
-        <nav>
-            <ul>
-                <li><a href="../index.html">Início</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-            </ul>
-        </nav>
-
-        <p>E-mail: contato@dudupetshop.com</p>
-
-        <p>Telefone: (51) 99999-9999</p>
-
-        <p>© 2026 Dudu Petshop - Projeto acadêmico</p>
-
+        <p>Dudu Petshop - Projeto acadêmico 2026</p>
+        <p>Contato: contato@dudupetshop.com</p>
     </footer>
 
 </body>
-
 </html>

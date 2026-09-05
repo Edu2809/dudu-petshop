@@ -4,148 +4,183 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Dudu Petshop</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS próprio -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
+    <!-- Cabeçalho -->
     <header>
-        <h1>Dudu Petshop</h1>
+        <div class="container">
+            <h1>🐾 Dudu Petshop</h1>
+            <p>Cuidando do seu pet com carinho!</p>
 
-        <h3>
-            Olá, sejam bem-vindos ao site do meu Petshop. Aqui vocês poderão
-            ver algumas fotos, valores e descrições dos produtos que nós vendemos.
-        </h3>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="Pages/sobre.html">Sobre</a></li>
-                <li><a href="Pages/servicos.html">Serviços</a></li>
-            </ul>
-        </nav>
+            <!-- Menu de navegação -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="Pages/sobre.html">Sobre nós</a></li>
+                    <li><a href="Pages/servicos.html">Serviços</a></li>
+                    <li><a href="Pages/cadastro.html">Cadastro</a></li>
+                    <li><a href="Pages/agendamento.html">Agendamento</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
 
-        <h2>Produtos</h2>
+        <!-- Carrossel Bootstrap -->
+        <section class="container my-4">
 
-        <section>
-            <h2>Higiene</h2>
+            <h2>Bem-vindo ao Dudu Petshop</h2>
 
-            <article>
-                <h3>Shampoo pelo brilhante</h3>
+            <div id="carrosselPetshop" class="carousel slide" data-bs-ride="carousel">
 
-                <img src="imgs/Produto 1.jpg" alt="Shampoo pelo brilhante" width="450">
+                <div class="carousel-inner">
 
-                <p>
-                    Um shampoo com produtos de ótima qualidade para o seu querido pet.
-                </p>
+                    <div class="carousel-item active">
+                        <img src="imgs/Produto 1.jpg"
+                             class="d-block w-100"
+                             alt="Produto para animais vendido no Dudu Petshop">
+                    </div>
 
-                <p>Preço: R$ 35,00</p>
-            </article>
+                    <div class="carousel-item">
+                        <img src="imgs/Produto 2.jpg"
+                             class="d-block w-100"
+                             alt="Produto para animais vendido no Dudu Petshop">
+                    </div>
 
-            <hr>
+                    <div class="carousel-item">
+                        <img src="imgs/Banho.jpg"
+                             class="d-block w-100"
+                             alt="Serviço de banho para pets">
+                    </div>
 
-            <article>
-                <h3>Escova de pentear</h3>
+                </div>
 
-                <img src="imgs/Produto 2.jpg" alt="Escova de pentear" width="400">
+                <button class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#carrosselPetshop"
+                        data-bs-slide="prev"
+                        aria-label="Imagem anterior">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
 
-                <p>
-                    Uma escova de madeira perfeita para pentear seu pet.
-                </p>
+                <button class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#carrosselPetshop"
+                        data-bs-slide="next"
+                        aria-label="Próxima imagem">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
 
-                <p>Preço: R$ 50,00</p>
-            </article>
+            </div>
+
         </section>
 
-        <hr>
+        <!-- Produtos -->
+        <section class="container">
 
-        <section>
-            <h2>Alimentação</h2>
+            <h2>Nossos produtos</h2>
 
-            <article>
-                <h3>Ração para cães</h3>
+            <!-- Categoria 1 -->
+            <h3>Higiene</h3>
 
-                <img src="imgs/Produto 3.jpg" alt="Ração para cães" width="400">
+            <div class="produtos">
 
-                <p>
-                    Ração completa e nutritiva para ajudar na alimentação do seu cão.
-                </p>
+                <article class="produto">
+                    <h4>Shampoo para pets</h4>
+                    <img src="imgs/Produto 1.jpg"
+                         alt="Frasco de shampoo para animais">
+                    <p>Shampoo para ajudar na higiene e limpeza dos pets.</p>
+                    <p><strong>Preço: R$ 30,00</strong></p>
+                </article>
 
-                <p>Preço: R$ 80,00</p>
-            </article>
+                <article class="produto">
+                    <h4>Escova de pentear</h4>
+                    <img src="imgs/Produto 2.jpg"
+                         alt="Escova para pentear pelos de animais">
+                    <p>Escova para auxiliar nos cuidados com os pelos dos pets.</p>
+                    <p><strong>Preço: R$ 25,00</strong></p>
+                </article>
 
-            <hr>
+            </div>
 
-            <article>
-                <h3>Petisco para cães</h3>
+            <!-- Categoria 2 -->
+            <h3>Alimentação</h3>
 
-                <img src="imgs/Produto 4.jpg" alt="Petisco para cães" width="400">
+            <div class="produtos">
 
-                <p>
-                    Petisco saboroso para agradar seu pet durante o dia.
-                </p>
+                <article class="produto">
+                    <h4>Ração para cães</h4>
+                    <img src="imgs/Produto 3.jpg"
+                         alt="Pacote de ração para cães">
+                    <p>Ração completa e nutritiva para ajudar na alimentação dos cães.</p>
+                    <p><strong>Preço: R$ 80,00</strong></p>
+                </article>
 
-                <p>Preço: R$ 25,00</p>
-            </article>
+                <article class="produto">
+                    <h4>Petisco para cães</h4>
+                    <img src="imgs/Produto 4.jpg"
+                         alt="Pacote de petisco para cães">
+                    <p>Petisco saboroso para agradar seu pet.</p>
+                    <p><strong>Preço: R$ 25,00</strong></p>
+                </article>
+
+            </div>
+
+            <!-- Categoria 3 -->
+            <h3>Acessórios</h3>
+
+            <div class="produtos">
+
+                <article class="produto">
+                    <h4>Coleira para cães</h4>
+                    <img src="imgs/Produto 5.jpg"
+                         alt="Coleira para cães">
+                    <p>Coleira confortável e resistente para passeios.</p>
+                    <p><strong>Preço: R$ 45,00</strong></p>
+                </article>
+
+                <article class="produto">
+                    <h4>Brinquedo para pets</h4>
+                    <img src="imgs/Produto 6.jpg"
+                         alt="Brinquedo para animais">
+                    <p>Brinquedo para ajudar na diversão e entretenimento do pet.</p>
+                    <p><strong>Preço: R$ 35,00</strong></p>
+                </article>
+
+            </div>
+
         </section>
 
-        <hr>
-
-        <section>
-            <h2>Acessórios</h2>
-
-            <article>
-                <h3>Coleira para cães</h3>
-
-                <img src="imgs/Produto 5.jpg" alt="Coleira para cães" width="400">
-
-                <p>
-                    Coleira confortável e resistente para passeios com seu pet.
-                </p>
-
-                <p>Preço: R$ 45,00</p>
-            </article>
-
-            <hr>
-
-            <article>
-                <h3>Brinquedo para pets</h3>
-
-                <img src="imgs/Produto 6.jpg" alt="Brinquedo para pets" width="400">
-
-                <p>
-                    Brinquedo para ajudar na diversão e entretenimento do seu pet.
-                </p>
-
-                <p>Preço: R$ 30,00</p>
-            </article>
+        <!-- Horário atualizado pelo JavaScript -->
+        <section class="container my-4">
+            <h2>Horário atual</h2>
+            <p id="relogio">Carregando horário...</p>
         </section>
 
     </main>
 
-    <hr>
-
+    <!-- Rodapé -->
     <footer>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="Pages/sobre.html">Sobre</a></li>
-                <li><a href="Pages/servicos.html">Serviços</a></li>
-            </ul>
-        </nav>
-
-        <p>E-mail: contato@dudupetshop.com</p>
-
-        <p>Telefone: (51) 99999-9999</p>
-
-        <p>© 2026 Dudu Petshop - Projeto acadêmico</p>
-
+        <p>Dudu Petshop - Projeto acadêmico 2026</p>
+        <p>Contato: contato@dudupetshop.com</p>
     </footer>
 
-</body>
+    <!-- JavaScript do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
+    <!-- JavaScript próprio -->
+    <script src="js/script.js"></script>
+
+</body>
 </html>
